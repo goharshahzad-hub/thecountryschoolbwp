@@ -14,3 +14,4 @@
 
 ## Done (recent)
 - [x] Campus visits restricted to Mon–Fri (admissions-officer edge function, tested live)
+- [ ] Voucher submission and financial workflows — improve the administrator experience and reliability; preserve existing fee rules and A4 outputs
