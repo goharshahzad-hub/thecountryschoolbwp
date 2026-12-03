@@ -22,6 +22,13 @@
       "when": 1796323011527,
       "tag": "0002_tighten_timetable_and_construction_access",
       "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1796323416370,
+      "tag": "0003_restrict_school_settings_access",
+      "breakpoints": true
     }
   ]
 }
